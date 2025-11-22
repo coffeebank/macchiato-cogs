@@ -1,0 +1,8 @@
+{
+  "author" : ["coffeebank"],
+  "install_msg" : "Hi, thanks for dropping by! I hope my cogs are useful for something in your server :) To see the source code and documentation, or to ask questions in the Support Discord, visit https://coffeebank.github.io/coffee-cogs/",
+  "name" : "macchiato-cogs",
+  "short" : " Just a simple espresso with a dash of art ☕ ",
+  "description" : " Just a simple espresso with a dash of art ☕ ",
+  "tags" : ["integrations", "services", "convenience", "webhooks"]
+}
